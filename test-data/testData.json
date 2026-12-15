@@ -1,0 +1,55 @@
+{
+  "user": {
+    "gender": "Female",
+    "firstName": "Haripriya",
+    "lastName": "sajeevan",
+    "emailPrefix": "haripriyawork1997",
+    "emailDomain": "gmail.com",
+    "existingEmail": "haripriyawork1997@gmail.com",
+    "password": "YourPassword123"
+  },
+  "homePage": {
+    "expectedTitle": "Demo Web Shop",
+    "categories": [
+      "BOOKS",
+      "COMPUTERS",
+      "ELECTRONICS",
+      "APPAREL & SHOES",
+      "DIGITAL DOWNLOADS",
+      "JEWELRY",
+      "GIFT CARDS"
+    ],
+    "footerHeaders": [
+      "INFORMATION",
+      "CUSTOMER SERVICE",
+      "MY ACCOUNT",
+      "FOLLOW US"
+    ],
+    "pollOption": "Good"
+  },
+  "books": {
+    "reviewBook": "Fiction",
+    "compareBooks": [
+      "Computing and Internet",
+      "Fiction"
+    ],
+    "review": {
+      "title": "good",
+      "text": "the best fiction ever"
+    }
+  },
+  "laptopOrder": {
+    "category": "Computers",
+    "subCategory": "Notebooks",
+    "productName": "14.1-inch Laptop",
+    "billing": {
+      "country": "India",
+      "state": "Other (Non US)",
+      "city": "kannur",
+      "address1": "kerala",
+      "zipCode": "123456",
+      "phoneNumber": "9876543210"
+    },
+    "paymentMethod": "Cash On Delivery (COD)"
+  }
+}
