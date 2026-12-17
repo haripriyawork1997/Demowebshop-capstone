@@ -13,17 +13,19 @@ export default defineConfig({
   retries: 0,
   reporter: [
     ['list'],
+    ['html'],
     ['allure-playwright', { outputFolder: 'allure-results' }],
   ],
-  webServer: {
-    command: 'npm run start',
-    port:3000,
-  },
+  //webServer: {
+    //command: 'npm run start',
+    //port:3000,
+  //},
   use: {
+   
     baseURL: process.env.BASE_URL,
-    headless:true,
+    headless:false,
     launchOptions: {
-      slowMo: 500,
+      slowMo: 1000,
     },
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
