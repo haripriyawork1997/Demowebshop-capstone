@@ -15,6 +15,10 @@ export default defineConfig({
     ['list'],
     ['allure-playwright', { outputFolder: 'allure-results' }],
   ],
+  webServer: {
+    command: 'npm run start',
+    port:3000,
+  },
   use: {
     baseURL: process.env.BASE_URL,
     headless:true,
